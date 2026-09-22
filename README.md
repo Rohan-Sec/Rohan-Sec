@@ -1,5 +1,5 @@
 # 👋 Hi, I'm Rohan Pandey
-  🛡️ SOC Analyst | Cybersecurity Engineer | Python Developer   
+  🛡️ Cybersecurity Engineer | Detection Engineering & Cloud Security | MSc @ Warwick   
 
 I build hands-on security labs to simulate real-world attack scenarios and detect them using SIEM technologies.  
 Currently focused on blue team operations, detection engineering, and security automation.
