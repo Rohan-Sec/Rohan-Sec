@@ -1,5 +1,5 @@
 # 👋 Hi, I'm Rohan Pandey
-   Cybersecurity Engineer | Detection Engineering & Cloud Security | MSc @ Warwick
+   SOC / Detection Analyst (aspiring) | MSc Cyber Security Engineering @ Warwick
 
 I build hands-on security labs to simulate real-world attack scenarios, detect them using SIEM technologies, and I'm now extending that foundation into securing cloud environments.
 
