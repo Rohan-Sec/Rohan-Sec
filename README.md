@@ -43,10 +43,9 @@ I build hands-on security labs to simulate real-world attack scenarios, detect t
 * VS Code
 * VirtualBox
 
-## 📌 Featured Repositories
+## 📌 Projects
 
-* **cybersecurity-incident-portfolio** — Hands-on SOC labs and attack simulations in a controlled environment, including a Windows brute-force detection project built and detected with Wazuh SIEM (Event ID 4625, MITRE T1110), with a full SOC-style incident report.
-* **cloud-security-notes** — Writeups from hands-on cloud security labs (flaws.cloud, TryHackMe), documenting AWS misconfigurations found and how I'd remediate them.
+* **[wazuh-rdp-bruteforce-detection](https://github.com/Rohan-Sec/wazuh-rdp-bruteforce-detection)**: Simulated RDP password guessing in a home lab, investigated Event ID 4625 in Wazuh SIEM, mapped to MITRE ATT&CK T1110.001, with a full incident report.
 
 ## 📫 How to Reach Me
 
