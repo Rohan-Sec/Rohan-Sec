@@ -32,6 +32,6 @@ Simulated RDP password guessing in a three-VM lab, investigated Event ID 4625 in
 
 ### 📫 Contact
 
-[LinkedIn](https://linkedin.com/in/rohann-pandey) · [ rohanpandey05@outlook.com ]
+[LinkedIn](https://linkedin.com/in/rohann-pandey) · [rohanpandey05@outlook.com](mailto:rohanpandey05@outlook.com)
 
-Open to SOC and detection analyst roles in the UK from June 2027.
+Open to SOC and detection analyst roles in the UK from September 2027.
