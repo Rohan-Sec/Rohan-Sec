@@ -1,54 +1,37 @@
-# 👋 Hi, I'm Rohan Pandey
-   SOC / Detection Analyst (aspiring) | MSc Cyber Security Engineering @ Warwick
+# Rohan Pandey
 
-I build hands-on security labs to simulate real-world attack scenarios, detect them using SIEM technologies, and I'm now extending that foundation into securing cloud environments.
+**Aspiring SOC / Detection Analyst** · MSc Cyber Security Engineering, University of Warwick (2026–27)
 
-## 👨‍💻 Who I Am
+I investigate security events and write them up the way a SOC would: what happened, how I know, what it means, and what to do next. Before my MSc, I was a security intern at a fintech company, where I investigated a production server running at 99% CPU with suspected cryptomining, and reported exposed services and web vulnerabilities across dev, beta and production.
 
-* 🎓 MSc Cybersecurity Engineering student at the University of Warwick, with a background in security & testing (pentesting, DAST/SAST, SBOM) from a fintech startup internship
-* 🛡️ Built hands-on SOC operations experience through detection engineering labs (Wazuh SIEM, Windows Event Log analysis, MITRE ATT&CK mapping)
-* ☁️ Extending that foundation into Cloud Security — IAM, monitoring, secure architecture, and cloud misconfiguration analysis
-* 🐍 Skilled in Python for automation, scripting, and security tooling
-* 🔐 Google Professional Cybersecurity Certificate holder
-* 🚀 Focused on practical, real-world security skills through lab-based projects
+---
 
-## 🔭 What I'm Currently Working On
+### 🔍 Projects
 
-* ☁️ Working through flaws.cloud and hands-on AWS security labs — writeups in `cloud-security-notes`
-* 🛡️ Continuing SOC-focused detection labs (Windows, Kali, Wazuh SIEM) — see `cybersecurity-incident-portfolio`
-* 🧠 Advancing Python for security automation and cloud scripting
-* 🌐 Strengthening backend and authentication concepts to understand modern attack surfaces
-* 📊 Improving analytical thinking through structured DSA practice
+**[Detecting an RDP brute-force attack with Wazuh SIEM](https://github.com/Rohan-Sec/wazuh-rdp-bruteforce-detection)**
+Simulated RDP password guessing in a three-VM lab, investigated Event ID 4625 in Wazuh (logon type 3, NTLM status codes), mapped the activity to MITRE ATT&CK T1110.001 and wrote an incident report, including what the detection missed.
 
-## 🛠️ Tools & Technologies
+---
 
-💻 Programming & Development
-* Python
-* SQL
+### 🛠️ Working on now
 
-🛡️ Security & Networking
-* Wazuh SIEM
-* Windows Event Log Analysis
-* Nmap
-* Wireshark
-* Linux (Kali & Ubuntu)
-* Network Segmentation & Lab Setup
+- Building a new SOC homelab with detection rules committed as code
+- Preparing for **Microsoft SC-200** (Security Operations Analyst), exam March 2027
+- MSc modules including **Cloud and Virtualisation Security**
 
-☁️ Cloud Security (in progress)
-* AWS (IAM, S3, EC2 security fundamentals)
-* Cloud misconfiguration analysis
+---
 
-⚙️ Tools
-* Git & GitHub
-* VS Code
-* VirtualBox
+### 🧰 Tools and skills
 
-## 📌 Projects
+**Security operations:** Wazuh SIEM · Windows Security event logs · MITRE ATT&CK · incident reporting · Wireshark · Nmap · Autopsy
+**Application security:** DAST · SAST · penetration test reporting · SBOMs
+**Networking:** TCP/IP · OSPF · NAT · ACLs · zone-based firewalls
+**Systems:** Linux (Ubuntu, Kali) · Windows · learning Python and KQL for security automation
 
-* **[wazuh-rdp-bruteforce-detection](https://github.com/Rohan-Sec/wazuh-rdp-bruteforce-detection)**: Simulated RDP password guessing in a home lab, investigated Event ID 4625 in Wazuh SIEM, mapped to MITRE ATT&CK T1110.001, with a full incident report.
+---
 
-## 📫 How to Reach Me
+### 📫 Contact
 
-* 💼 LinkedIn: https://linkedin.com/in/rohann-pandey
-* 📧 Email: rohanpandey05@outlook.com
-* 🌐 GitHub: You're already here 😊
+[LinkedIn](https://linkedin.com/in/rohann-pandey) · [ rohanpandey05@outlook.com ]
+
+Open to SOC and detection analyst roles in the UK from June 2027.
